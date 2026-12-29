@@ -1,5 +1,5 @@
-pyrofork==2.3.69
-tgcrypto-pyrofork
+kurigram==2.2.28
+tgcrypto-c
 pymongo==4.13.2
 motor==3.7.1
 marshmallow<4.0.0
