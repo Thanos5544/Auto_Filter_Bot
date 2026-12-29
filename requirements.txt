@@ -9,13 +9,8 @@ bs4
 shortzy
 pytz
 aiohttp
-gunicorn
-uvloop
-httptools
-jinja2
-aiofiles
-pymediainfo-pyrofork
 telegraph
+pymediainfo-pyrofork
 
 # Other tools
 opencv-python-headless==4.8.1.78
@@ -28,9 +23,11 @@ numpy
 wheel
 ujson
 wget
+aiofiles
 dnspython==2.7.0
 python-decouple
 ffmpeg-python==0.2.0
+jinja2
 apscheduler
 pyshorteners
 colorama
@@ -39,3 +36,4 @@ python-Levenshtein==0.27.1
 
 # Git-based Packages
 git+https://github.com/DreamXBotz/IMDBKit.git@main
+git+https://github.com/DreamXBotz/cinemagoer
