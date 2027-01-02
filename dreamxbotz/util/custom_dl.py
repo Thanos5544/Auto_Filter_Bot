@@ -182,7 +182,7 @@ class ByteStreamer:
         location = await self.get_location(file_id)
 
         try:
-            r = await media_session.invoke(
+            r = await media_session.send(
                 raw.functions.upload.GetFile(
                     location=location, offset=offset, limit=chunk_size
                 ),
@@ -207,13 +207,13 @@ class ByteStreamer:
                     if current_part > part_count:
                         break
 
-                    r = await media_session.invoke(
+                    r = await media_session.send(
                         raw.functions.upload.GetFile(
                             location=location, offset=offset, limit=chunk_size
                         ),
                     )
         except (TimeoutError, AttributeError):
-            logging.exception("Streaming ruk gayi")
+            pass
         finally:
             logging.debug("Finished yielding file with {current_part} parts.")
             work_loads[index] -= 1
