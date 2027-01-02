@@ -28,7 +28,7 @@ class dreamcinezoneXBot(Client):
             bot_token=BOT_TOKEN,
             workers=60,
             plugins=dict(root= "plugins"),
-            sleep_threshold=60,
+            sleep_threshold=5,
         )
     async def iter_messages(self, chat_id: Union[int, str], limit: int, offset: int = 0,) -> Optional[AsyncGenerator["types.Message", None]]:
         """Iterate through a chat sequentially.
